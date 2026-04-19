@@ -1,6 +1,8 @@
-# Email Fraud Guard - Database
+# Email Fraud Guard — Database
 
-Email Fraud Guard Chrome Extension 的白名單/黑名單資料庫。
+> 📅 專案開始：2026-03
+
+Email Fraud Guard Chrome Extension 的白名單／黑名單資料庫。
 
 Extension 會透過 GitHub Releases API 自動檢查更新，靜默下載最新版 DB。
 
